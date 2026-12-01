@@ -105,3 +105,33 @@ W ramach lekcji przetestowano zachowanie aplikacji po wpisaniu wartości niebęd
    ```bash
    dotnet run --project minutnik/minutnik.csproj
    ```
+
+---
+
+## Zadanie 4.1 — analiza promptu z pokazu
+
+Prompt z [lekcji „Na żywo: agent buduje aplikację”](https://ttcmd.vercel.app/moduly/02-warsztat/na-zywo-agent-buduje-aplikacje) rozbijam na jego instrukcje. „Co” oznacza oczekiwane zachowanie lub rezultat aplikacji, „jak” — ograniczenia technologiczne i sposób pracy, a „koniec” — sprawdzalne kryterium ukończenia.
+
+| Linia lub instrukcja promptu | Klasyfikacja |
+| --- | --- |
+| Zbuduj desktopową aplikację fiszek „Fiszki”. | Co |
+| Użyj C#, .NET 8, WPF i Windows. | Jak |
+| Utwórz projekt o podanej nazwie w bieżącym katalogu. | Jak |
+| Nie dodawaj pakietów NuGet, chyba że są konieczne; uzasadnij każdy dodany pakiet. | Jak |
+| 1. Tworzenie i usuwanie zestawów, z polską nazwą „zestaw”. | Co |
+| 2. Dodawanie, edycja i usuwanie kart z przodem i tyłem. | Co |
+| 3. Tryb powtórek, sprawdzanie odpowiedzi, oznaczanie znajomości i wcześniejsze powroty trudniejszych kart. | Co |
+| 4. Zachowanie danych między uruchomieniami. | Co |
+| 5. Liczba kart do powtórki dziś przy każdym zestawie. | Co |
+| 6. Trzy przykładowe zestawy przy pierwszym uruchomieniu, tylko gdy nie ma zapisanych danych. | Co |
+| 7. Polski przycisk instrukcji z opisem używania i harmonogramu powtórek. | Co |
+| 8. Polski tekst interfejsu z poprawnymi znakami diakrytycznymi. | Co |
+| Nie zadawaj pytań; podejmuj brakujące decyzje i zapisuj każdą w `DECISIONS.md` wraz z odrzuconą alternatywą. | Jak |
+| Ukończenie: `dotnet build` bez błędów, `dotnet run` uruchamia aplikację, a agent sam to sprawdza. | Koniec |
+| Na końcu utwórz polski `README.md` z instrukcją uruchomienia i listą niezrealizowanych rzeczy. | Co |
+
+**Liczby:** co — 10, jak — 4, koniec — 1. Najmniej jest kryteriów ukończenia: prompt podaje jedno sprawdzalne kryterium dla całego zadania, a większość treści opisuje zachowanie aplikacji.
+
+### Reset w środku przerwy
+
+Sprawdziłem aktualne zachowanie: Reset wraca do fazy pracy i ustawia czas pracy, ale nie zeruje licznika ukończonych cykli ani historii. Siedem zasad nie rozstrzyga tej sytuacji i nie ma w repozytorium zapisu, że był to mój wybór; traktuję więc obecne zachowanie jako decyzję agenta/modelu, a nie potwierdzoną decyzję użytkownika.

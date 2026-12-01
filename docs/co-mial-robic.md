@@ -2,7 +2,7 @@
 
 ## Co robi
 
-1. Program pokazuje osobne pola czasu pracy i przerwy; początkowo są to 25 i 5 minut.
+1. Program pozwala ustawić czas pracy i przerwy przed startem; początkowo są to 25 i 5 minut.
 2. Program pozwala uruchomić i wstrzymać odliczanie oraz zresetować je do początku fazy pracy.
 3. Program pokazuje pozostały czas w formacie `mm:ss` oraz bieżący stan pracy albo przerwy.
 4. Po zakończeniu pracy program sam rozpoczyna przerwę, a po jej zakończeniu sam rozpoczyna kolejny czas pracy.

@@ -1,0 +1,1 @@
+Spośród pięciu zdań „Kiedy…, to…” trzy da się sprawdzić od razu po uruchomieniu (wartości początkowe, Start i Pauza), a dwóch nie: automatyczne przejście wymaga minuty pracy, a sprawdzenie ukończonego cyklu — kolejnej minuty przerwy.
